@@ -1,0 +1,1 @@
+SELECT * FROM {{source('sud_sch','customer')}}

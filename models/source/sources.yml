@@ -1,0 +1,9 @@
+version: 2
+sources:
+ - name: sud_sch
+   database: dbt1
+   schema: sud_sch
+   description: "snowflake source "
+   tables:
+     - name: customer
+     - name: date_dim
